@@ -1,0 +1,42 @@
+{
+  "title": "Yoren Global Chinese-Language Mental Health Crisis Helpline Dataset",
+  "upload_type": "dataset",
+  "description": "An open-access, machine-readable public dataset of verified emergency numbers, mental health crisis helplines, and public urgent-care navigation pathways across 33 countries and regions, structured in Simplified Chinese with English metadata for overseas Chinese speakers, international students, student organisations, researchers, and public-interest developers. Contains 156 verified public service entries backed by 146 official primary sources (last verified 2026-09-26). Strictly public emergency, crisis, and public-system navigation data; no commercial services or paid listings are included. Directly supports UN Sustainable Development Goal 3 (Targets 3.4 and 3.8). Published by Yoren (有人心理, https://yoren.co/en/help-open-data/) under CC BY-SA 4.0.",
+  "creators": [
+    {
+      "name": "Liu, Jichuan",
+      "affiliation": "Yoren (有人心理, yoren.co)"
+    }
+  ],
+  "keywords": [
+    "mental health",
+    "crisis helplines",
+    "suicide prevention",
+    "Chinese-language",
+    "overseas Chinese",
+    "international students",
+    "public health",
+    "open data",
+    "SDG 3",
+    "digital public goods"
+  ],
+  "license": "cc-by-sa-4.0",
+  "language": "zho",
+  "version": "1.0.0",
+  "publication_date": "2026-12-20",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://yoren.co/en/help-open-data/",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://yoren.co/help/",
+      "relation": "isDerivedFrom",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ]
+}

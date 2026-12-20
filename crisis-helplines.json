@@ -1,0 +1,3251 @@
+{
+  "name": "Yoren Global Chinese-Language Mental Health Crisis Helpline Dataset",
+  "version": "1.0.0",
+  "lastVerified": "2026-09-26",
+  "license": "CC-BY-SA-4.0",
+  "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "owner": "Jichuan Liu (Yoren, yoren.co)",
+  "attribution": "Yoren Global Chinese-Language Mental Health Crisis Helpline Dataset (https://yoren.co/help/), licensed under CC BY-SA 4.0",
+  "documentationUrl": "https://yoren.co/en/help-open-data/",
+  "directoryUrl": "https://yoren.co/help/",
+  "csvUrl": "https://yoren.co/help/crisis-helplines.csv",
+  "contactEmail": "service@yoren.co",
+  "groups": [
+    "中国",
+    "北美",
+    "欧洲",
+    "大洋洲",
+    "亚洲"
+  ],
+  "regionCount": 33,
+  "entryCount": 156,
+  "primarySourceCount": 146,
+  "regions": [
+    {
+      "cc": "cn",
+      "isoAlpha2": "CN",
+      "name": "中国大陆",
+      "en": "Chinese Mainland",
+      "group": "中国",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/cn/",
+      "lede": "急救打 120，想找人说话打 12356。",
+      "urgent": [
+        {
+          "name": "120 院前医疗急救",
+          "area": "全国",
+          "when": "每天 24 小时受理",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "120",
+              "tel": "120"
+            }
+          ],
+          "source": "中国政府网 · 国务院公报《院前医疗急救管理办法》",
+          "sourceUrl": "https://www.gov.cn/gongbao/content/2014/content_2580977.htm"
+        }
+      ],
+      "now": [
+        {
+          "name": "12356 心理援助热线",
+          "area": "全国，原则上每个设区的市至少开通 1 条",
+          "when": "每日不少于 18 小时，具体时段以属地热线为准",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "12356",
+              "tel": "12356"
+            }
+          ],
+          "source": "中国政府网 · 关于启用“12356”全国统一心理援助热线电话号码的通知",
+          "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202412/content_6994470.htm"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "医疗机构精神科 / 心理科门诊",
+          "area": "全国",
+          "use": "需要诊断、用药或持续治疗时",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "到综合医院精神科或心理科、精神专科医院挂号就诊"
+            }
+          ],
+          "source": "中国政府网 ·《中华人民共和国精神卫生法》",
+          "sourceUrl": "https://www.gov.cn/guoqing/2021-10/29/content_5647635.htm"
+        }
+      ]
+    },
+    {
+      "cc": "hk",
+      "isoAlpha2": "HK",
+      "name": "中国香港",
+      "en": "Hong Kong SAR",
+      "group": "中国",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/hk/",
+      "lede": "紧急打 999。18111 精神健康支援热线 24 小时接听，粤语、普通话、英语都可以。",
+      "urgent": [
+        {
+          "name": "999 紧急求助",
+          "area": "全境",
+          "use": "需要警察、消防或救护车的紧急情况",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            }
+          ],
+          "source": "香港特别行政区政府 · 香港政府一站通「寻求紧急援助」",
+          "sourceUrl": "https://www.gov.hk/tc/nonresidents/visitinghk/usefulinfo/emergency.htm"
+        }
+      ],
+      "now": [
+        {
+          "name": "「情绪通」18111 精神健康支援热线",
+          "area": "全境",
+          "when": "每天 24 小时",
+          "lang": "粤语、普通话、英语，另有九种少数族裔语言",
+          "use": "受过训练的接线员当场谈，需要时转介到相应机构",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "18111",
+              "tel": "18111"
+            }
+          ],
+          "source": "香港特别行政区政府新闻公报 ·「情绪通」热线 18111 推出全新功能",
+          "sourceUrl": "https://www.info.gov.hk/gia/general/202511/04/P2025110400342.htm"
+        },
+        {
+          "name": "医院管理局精神健康专线",
+          "area": "全境",
+          "when": "每天 24 小时",
+          "use": "精神健康咨询与转介",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "2466 7350",
+              "tel": "+85224667350"
+            }
+          ],
+          "source": "香港卫生署卫生防护中心 · 寻求协助",
+          "sourceUrl": "https://www.chp.gov.hk/tc/features/48085.html"
+        },
+        {
+          "name": "撒玛利亚会",
+          "area": "全境",
+          "when": "每天 24 小时",
+          "lang": "中文",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "2896 0000",
+              "tel": "+85228960000"
+            }
+          ],
+          "source": "香港卫生署卫生防护中心 · 寻求协助",
+          "sourceUrl": "https://www.chp.gov.hk/tc/features/48085.html"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "赛马会情绪 GPS 心理支援计划",
+          "who": "18 岁以上、能读写中文",
+          "area": "全境",
+          "use": "轻中度抑郁或焦虑的评估与早期干预，每节港币 100 元，可面谈、视频或电话",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "3188 2550",
+              "tel": "+85231882550"
+            },
+            {
+              "label": "网页",
+              "value": "服务流程与收费",
+              "url": "https://www.egps.hk/1to1-procedure-pricing"
+            }
+          ],
+          "source": "赛马会情绪 GPS 心理支援计划 · 服务流程与收费",
+          "sourceUrl": "https://www.egps.hk/1to1-procedure-pricing"
+        },
+        {
+          "name": "医院管理局精神科专科门诊",
+          "area": "公立医院",
+          "use": "需要诊断、用药或持续治疗时走公立系统；转介信须由本地注册医生在最近三个月内签发",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "带医生转介信和身份证明文件到专科门诊新症预约处办理"
+            }
+          ],
+          "source": "香港医院管理局 · 专科门诊服务",
+          "sourceUrl": "https://www.ha.org.hk/visitor/ha_serviceguide_details.asp?Content_ID=10053&IndexPage=200068&Lang=CHIB5"
+        }
+      ]
+    },
+    {
+      "cc": "mo",
+      "isoAlpha2": "MO",
+      "name": "中国澳门",
+      "en": "Macao SAR",
+      "group": "中国",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/mo/",
+      "lede": "紧急打 999。心晴热线 2871 2356 全天中英双语，明爱生命热线 2852 5222 是中文线。",
+      "urgent": [
+        {
+          "name": "999 紧急求助热线",
+          "area": "全境",
+          "use": "任何紧急医疗事件，以及牵涉生命安全的案件；拨 110 或 112 会自动接驳到 999",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            }
+          ],
+          "source": "澳门特别行政区政府入口网站 · 紧急电话求助（999）",
+          "sourceUrl": "https://www.gov.mo/zh-hant/services/ps-1486/ps-1486a/"
+        }
+      ],
+      "now": [
+        {
+          "name": "心晴热线",
+          "area": "全境",
+          "when": "每天 24 小时",
+          "lang": "中英双语；官方未写明粤语还是普通话",
+          "use": "不记名、不设门槛，可谈情绪困扰、学业压力、家庭关系",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "2871 2356",
+              "tel": "+85328712356"
+            }
+          ],
+          "source": "澳门特别行政区政府入口网站 ·「心晴热线」提供 24 小时心理健康咨询服务",
+          "sourceUrl": "https://www.gov.mo/zh-hant/news/1197670/"
+        },
+        {
+          "name": "澳门明爱生命热线",
+          "area": "全境",
+          "when": "每天 24 小时",
+          "use": "电话情绪疏导",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "2852 5222（中文）",
+              "tel": "+85328525222"
+            },
+            {
+              "label": "电话",
+              "value": "2852 5777（外文）",
+              "tel": "+85328525777"
+            }
+          ],
+          "source": "澳门特别行政区政府教育及青年发展局 · 社区求助热线",
+          "sourceUrl": "https://portal.dsedj.gov.mo/webdsejspace/site/stucounselling/index.jsp?con=hotline"
+        },
+        {
+          "name": "社会工作局辅导热线",
+          "area": "全境",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "2826 1126",
+              "tel": "+85328261126"
+            }
+          ],
+          "source": "澳门特别行政区政府教育及青年发展局 · 社区求助热线",
+          "sourceUrl": "https://portal.dsedj.gov.mo/webdsejspace/site/stucounselling/index.jsp?con=hotline"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "卫生中心心理保健门诊",
+          "area": "全境",
+          "use": "澳门 8 间卫生中心设心理保健门诊，评估后按需要转介仁伯爵综合医院精神科",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "到所属卫生中心挂号，由医生或心理治疗师评估"
+            }
+          ],
+          "source": "澳门特别行政区政府入口网站 · 特区政府多管齐下促进居民精神健康",
+          "sourceUrl": "https://www.gov.mo/zh-hant/news/1024135/"
+        }
+      ]
+    },
+    {
+      "cc": "tw",
+      "isoAlpha2": "TW",
+      "name": "中国台湾",
+      "en": "Taiwan, China",
+      "group": "中国",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/tw/",
+      "lede": "报警 110，火警与救护 119。1925 安心专线全年 24 小时免付费。",
+      "urgent": [
+        {
+          "name": "110 报警 / 119 火警与救护",
+          "area": "台湾地区",
+          "use": "需要警察，或发生火灾、需要救护车时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "110",
+              "tel": "110"
+            },
+            {
+              "label": "电话",
+              "value": "119",
+              "tel": "119"
+            }
+          ],
+          "source": "台湾地区卫生福利主管部门 · 咨询及救援服务专线",
+          "sourceUrl": "https://dep.mohw.gov.tw/DOMHAOH/cp-327-8715-107.html"
+        }
+      ],
+      "now": [
+        {
+          "name": "1925 安心专线",
+          "area": "台湾地区",
+          "when": "全年无休，每天 24 小时",
+          "use": "免付费心理咨询，市话和手机都可拨",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1925",
+              "tel": "1925"
+            }
+          ],
+          "source": "台湾地区卫生福利主管部门 ·「1925」安心专线",
+          "sourceUrl": "https://www.mohw.gov.tw/cp-16-48244-1.html",
+          "extraSources": [
+            {
+              "source": "台湾地区卫生福利主管部门心理健康司 · 1925 安心专线",
+              "sourceUrl": "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html"
+            }
+          ]
+        },
+        {
+          "name": "1995 生命线",
+          "area": "台湾地区",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1995",
+              "tel": "1995"
+            }
+          ],
+          "source": "台湾地区卫生福利主管部门 · 咨询及救援服务专线",
+          "sourceUrl": "https://dep.mohw.gov.tw/DOMHAOH/cp-327-8715-107.html"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "各县市社区心理咨商服务",
+          "area": "台湾地区",
+          "use": "由各县市卫生局或社区心理卫生中心提供，电话或线上预约；收费按各地规定",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按县市查社区心理卫生中心",
+              "url": "https://dep.mohw.gov.tw/Domhaoh/cp-4558-69568-107.html"
+            }
+          ],
+          "source": "台湾地区卫生福利主管部门心理健康司 · 各县市社区心理咨商服务一览表",
+          "sourceUrl": "https://dep.mohw.gov.tw/Domhaoh/cp-4558-69568-107.html"
+        }
+      ]
+    },
+    {
+      "cc": "us",
+      "isoAlpha2": "US",
+      "name": "美国",
+      "en": "United States",
+      "group": "北美",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/us/",
+      "lede": "现在有危险，打 911 或去急诊。想找人说话，打 988 或发短信到 988。",
+      "urgent": [
+        {
+          "name": "911 / 最近的急诊室",
+          "area": "全国",
+          "use": "危及生命时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "911",
+              "tel": "911"
+            },
+            {
+              "label": "地点",
+              "value": "最近的急诊室"
+            }
+          ],
+          "source": "美国国立精神卫生研究院（NIMH）· Help for Mental Illnesses",
+          "sourceUrl": "https://www.nimh.nih.gov/health/find-help"
+        }
+      ],
+      "now": [
+        {
+          "name": "988 Lifeline",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "短信和在线聊天只有英语；中文口译只在语音电话上",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "988",
+              "tel": "988"
+            },
+            {
+              "label": "短信",
+              "value": "988",
+              "sms": "988"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://chat.988lifeline.org/"
+            }
+          ],
+          "source": "美国国立精神卫生研究院（NIMH）· Help for Mental Illnesses",
+          "sourceUrl": "https://www.nimh.nih.gov/health/find-help"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "FindTreatment.gov",
+          "area": "全国",
+          "use": "SAMHSA 官方检索工具",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按位置检索心理健康与成瘾治疗机构",
+              "url": "https://findtreatment.gov/"
+            }
+          ],
+          "source": "美国国立精神卫生研究院（NIMH）· Help for Mental Illnesses",
+          "sourceUrl": "https://www.nimh.nih.gov/health/find-help"
+        }
+      ],
+      "chinese": {
+        "value": "拨 988 接通后说 Mandarin，全天有口译。",
+        "source": "988 Lifeline · 简体中文口译服务",
+        "sourceUrl": "https://988lifeline.org/interpretation-services/chinese-simplified/"
+      }
+    },
+    {
+      "cc": "ca",
+      "isoAlpha2": "CA",
+      "name": "加拿大",
+      "en": "Canada",
+      "group": "北美",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/ca/",
+      "lede": "急救打 911。988 自杀危机热线可打可发短信。Kids Help Phone 收到 29 岁，能安排普通话译员。",
+      "urgent": [
+        {
+          "name": "911 报警与急救",
+          "area": "全国",
+          "use": "有立即危险或需要紧急医疗救助时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "911",
+              "tel": "911"
+            }
+          ],
+          "source": "加拿大政府 · Mental health support: Get help",
+          "sourceUrl": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+        }
+      ],
+      "now": [
+        {
+          "name": "9-8-8 Suicide Crisis Helpline",
+          "who": "有自杀念头的人，以及担心身边人的人",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "988",
+              "tel": "988"
+            },
+            {
+              "label": "短信",
+              "value": "988",
+              "sms": "988"
+            }
+          ],
+          "source": "加拿大政府 · Mental health support: Get help",
+          "sourceUrl": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+        },
+        {
+          "name": "Kids Help Phone",
+          "who": "5 至 29 岁",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1-800-668-6868",
+              "tel": "18006686868"
+            },
+            {
+              "label": "短信",
+              "value": "发送 CONNECT 到 686868",
+              "sms": "686868"
+            }
+          ],
+          "source": "加拿大政府 · Mental health support: Get help",
+          "sourceUrl": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "加拿大政府 · 各省心理健康服务",
+          "area": "全国",
+          "use": "找家庭医生、心理师、精神卫生护士或社工",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按省与地区查当地服务",
+              "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+            }
+          ],
+          "source": "加拿大政府 · Mental health support: Get help",
+          "sourceUrl": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+        }
+      ],
+      "chinese": {
+        "value": "Kids Help Phone 的电话服务可经受训译员提供普通话等 100 多种语言。",
+        "source": "Kids Help Phone · Call",
+        "sourceUrl": "https://kidshelpphone.ca/call"
+      }
+    },
+    {
+      "cc": "uk",
+      "isoAlpha2": "GB",
+      "name": "英国",
+      "en": "United Kingdom",
+      "group": "欧洲",
+      "checked": "2026-09-26",
+      "pageUrl": "https://yoren.co/help/uk/",
+      "lede": "紧急打 999。拿不准时，英格兰、苏格兰打 111 选心理健康选项，威尔士打 111 按 2，北爱尔兰打 Lifeline 0808 808 8000。",
+      "urgent": [
+        {
+          "name": "999 / 就近急诊（A&E）",
+          "area": "全国",
+          "use": "本人或他人的生命有危险，或无法保证安全时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            },
+            {
+              "label": "地点",
+              "value": "就近急诊 A&E"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· Where to get urgent help for mental health",
+          "sourceUrl": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/"
+        }
+      ],
+      "now": [
+        {
+          "name": "NHS 111",
+          "area": "英格兰",
+          "use": "需要紧急心理帮助、但没有立即生命危险时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "111，接通后选心理健康选项",
+              "tel": "111"
+            },
+            {
+              "label": "网页",
+              "value": "在线分诊",
+              "url": "https://111.nhs.uk/triage/check-your-mental-health-symptoms"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· Where to get urgent help for mental health",
+          "sourceUrl": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/"
+        },
+        {
+          "name": "NHS 24 心理健康热线（111）",
+          "who": "所有年龄",
+          "area": "苏格兰",
+          "use": "需要紧急心理帮助、但没有立即生命危险时；免费，不会出现在话费单上",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "111，接通后选心理健康选项",
+              "tel": "111"
+            }
+          ],
+          "source": "NHS inform（苏格兰）· Get urgent mental health help",
+          "sourceUrl": "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-support/get-urgent-mental-health-help/"
+        },
+        {
+          "name": "NHS 111 Wales（按 2）",
+          "who": "所有年龄",
+          "area": "威尔士",
+          "when": "每天 24 小时",
+          "use": "直接接通所在地区的心理健康专业人员；手机没有话费也能免费拨打",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "111，接通后按 2",
+              "tel": "111"
+            }
+          ],
+          "source": "威尔士政府 · NHS 111 Press 2",
+          "sourceUrl": "https://www.gov.wales/nhs-111-press-2"
+        },
+        {
+          "name": "Lifeline",
+          "area": "北爱尔兰",
+          "when": "每天 24 小时",
+          "use": "感到痛苦或绝望时，由咨询师接听、保密倾听",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0808 808 8000",
+              "tel": "08088088000"
+            }
+          ],
+          "source": "北爱尔兰卫生部 · Signposts to Help",
+          "sourceUrl": "https://www.health-ni.gov.uk/articles/signposts-help"
+        },
+        {
+          "name": "Samaritans",
+          "area": "英国和爱尔兰",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 123（免费）",
+              "tel": "116123"
+            }
+          ],
+          "source": "Samaritans · Contact a Samaritan",
+          "sourceUrl": "https://www.samaritans.org/how-we-can-help/contact-samaritan/"
+        },
+        {
+          "name": "Shout 85258",
+          "area": "英国",
+          "when": "每天 24 小时",
+          "use": "不方便打电话时，用短信和受过训练的志愿者交流；免费、保密",
+          "lines": [
+            {
+              "label": "短信",
+              "value": "发送 SHOUT 到 85258",
+              "sms": "85258"
+            }
+          ],
+          "source": "Shout 85258 · Get help",
+          "sourceUrl": "https://giveusashout.org/get-help/"
+        },
+        {
+          "name": "HOPELINE247（Papyrus）",
+          "who": "有自杀想法的人，以及担心他们的人",
+          "area": "英国",
+          "when": "每天 24 小时，全年无休，含公共假日",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0800 068 4141",
+              "tel": "08000684141"
+            },
+            {
+              "label": "短信",
+              "value": "发送 HOPE 到 88247",
+              "sms": "88247"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· 服务目录 PAPYRUS Prevention of Young Suicide",
+          "sourceUrl": "https://www.nhs.uk/services/service-directory/papyrus-prevention-of-young-suicide/N11017950"
+        },
+        {
+          "name": "Breathing Space",
+          "who": "16 岁及以上",
+          "area": "苏格兰",
+          "when": "周一至周四 18:00 到次日 2:00；周五 18:00 到周一 6:00",
+          "use": "情绪低落、抑郁或焦虑时的保密倾听",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0800 83 85 87",
+              "tel": "0800838587"
+            }
+          ],
+          "source": "苏格兰政府 · Primary care services: mental health and wellbeing resources",
+          "sourceUrl": "https://www.gov.scot/publications/resources-mental-health-wellbeing-primary-care-services/pages/7/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "学校心理咨询（Counselling Service）",
+          "area": "英国各大学",
+          "use": "多数大学有免费、保密的校内心理咨询，本科生和研究生都能用；不少学校设有心理健康顾问，符合条件的学生还可能获得考试延时、作业延期等合理调整",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "在本校官网的 counselling 栏目了解服务并预约"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· Counselling for student mental health problems",
+          "sourceUrl": "https://www.nhs.uk/mental-health/children-and-young-adults/help-for-teenagers-young-adults-and-students/student-mental-health-counselling/"
+        },
+        {
+          "name": "NHS Talking Therapies",
+          "who": "18 岁及以上；部分地区接受 16 或 17 岁",
+          "area": "英格兰",
+          "use": "焦虑、抑郁等问题可不经全科医生自我转介；年龄和注册条件按当地服务",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按地区检索并自我转介",
+              "url": "https://www.nhs.uk/nhs-services/mental-health-services/find-nhs-talking-therapies-for-anxiety-and-depression/"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· Talking therapies",
+          "sourceUrl": "https://www.nhs.uk/tests-and-treatments/talking-therapies/"
+        },
+        {
+          "name": "全科医生（GP）",
+          "who": "交过移民健康附加费（IHS）的留学生，签证生效起可免费使用 NHS；处方、牙科等部分服务仍需付费",
+          "area": "英格兰",
+          "use": "GP 可以和你谈心理状况，帮你找到合适的心理健康服务；在英格兰注册免费，不需要身份证件、地址或移民身份证明",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "在线查找并注册 GP",
+              "url": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· How to register with a GP surgery",
+          "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+          "extraSources": [
+            {
+              "source": "英国国民保健署（NHS）· How to access mental health services",
+              "sourceUrl": "https://www.nhs.uk/mental-health/social-care-and-your-rights/how-to-access-mental-health-services/"
+            },
+            {
+              "source": "英国政府（GOV.UK）· Pay for UK healthcare as part of your immigration application",
+              "sourceUrl": "https://www.gov.uk/healthcare-immigration-application"
+            }
+          ]
+        },
+        {
+          "name": "UKCP 心理治疗师目录",
+          "area": "英国",
+          "use": "自费找持英国注册资格、能用中文的心理治疗师",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按语言筛选普通话、粤语，可选线上",
+              "url": "https://www.psychotherapy.org.uk/find-a-therapist/"
+            }
+          ],
+          "source": "英国心理治疗委员会（UKCP）· Find a therapist",
+          "sourceUrl": "https://www.psychotherapy.org.uk/find-a-therapist/"
+        },
+        {
+          "name": "Hub of Hope",
+          "area": "英国",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按邮编检索本地心理服务",
+              "url": "https://hubofhope.co.uk/"
+            }
+          ],
+          "source": "英国国民保健署（NHS）· Mental health services",
+          "sourceUrl": "https://www.nhs.uk/nhs-services/mental-health-services/"
+        }
+      ],
+      "chinese": {
+        "value": "在苏格兰打 111 后按 9，再按提示选普通话，NHS 24 会安排免费口译，三方通话。",
+        "source": "NHS inform（苏格兰）· Get urgent mental health help",
+        "sourceUrl": "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-support/get-urgent-mental-health-help/"
+      }
+    },
+    {
+      "cc": "ie",
+      "isoAlpha2": "IE",
+      "name": "爱尔兰",
+      "en": "Ireland",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/ie/",
+      "lede": "112 和 999 都通急救，也可以直接去医院急诊科。Samaritans 116 123 全天接听。",
+      "urgent": [
+        {
+          "name": "112 / 999 紧急号码",
+          "area": "全国",
+          "use": "本人或身边人即将自伤或伤人时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            },
+            {
+              "label": "地点",
+              "value": "最近的医院急诊科"
+            }
+          ],
+          "source": "爱尔兰卫生服务局（HSE）· Get urgent help for a mental health crisis",
+          "sourceUrl": "https://www2.hse.ie/mental-health/services-support/get-urgent-help/"
+        }
+      ],
+      "now": [
+        {
+          "name": "Samaritans",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 123（免费）",
+              "tel": "116123"
+            }
+          ],
+          "source": "爱尔兰卫生服务局（HSE）· Get urgent help for a mental health crisis",
+          "sourceUrl": "https://www2.hse.ie/mental-health/services-support/get-urgent-help/"
+        },
+        {
+          "name": "Text About It",
+          "area": "全国",
+          "when": "每天任何时间",
+          "lines": [
+            {
+              "label": "短信",
+              "value": "发送 TALK 到 50808",
+              "sms": "50808"
+            }
+          ],
+          "source": "Text About It · 官网",
+          "sourceUrl": "https://www.textaboutit.ie/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "Your Mental Health information line",
+          "area": "全国",
+          "when": "任何时间",
+          "use": "问清 HSE 有哪些心理服务、怎么进入，这条线本身不做咨询",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1800 111 888",
+              "tel": "1800111888"
+            }
+          ],
+          "source": "爱尔兰卫生服务局（HSE）· Your Mental Health information line",
+          "sourceUrl": "https://www2.hse.ie/mental-health/services-support/your-mental-health-information-line/"
+        },
+        {
+          "name": "HSE 社区心理健康团队",
+          "area": "全国",
+          "use": "中重度问题的公立诊治路径，先看家庭医生由他转介，不能自己转介",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按居住地查所属团队",
+              "url": "https://www2.hse.ie/mental-health/services-support/community-mental-health-teams/"
+            }
+          ],
+          "source": "爱尔兰卫生服务局（HSE）· Community mental health teams",
+          "sourceUrl": "https://www2.hse.ie/mental-health/services-support/community-mental-health-teams/"
+        }
+      ]
+    },
+    {
+      "cc": "de",
+      "isoAlpha2": "DE",
+      "name": "德国",
+      "en": "Germany",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/de/",
+      "lede": "急救 112，报警 110。TelefonSeelsorge 0800 111 0 111 全天免费接听。",
+      "urgent": [
+        {
+          "name": "112 急救 / 110 报警",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "有生命危险、火灾或遭到威胁时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "电话",
+              "value": "110",
+              "tel": "110"
+            }
+          ],
+          "source": "德国联邦与各州警察犯罪预防中心 · Notruf richtig absetzen",
+          "sourceUrl": "https://www.polizei-beratung.de/aktuelles/detailansicht/notruf-richtig-absetzen/"
+        }
+      ],
+      "now": [
+        {
+          "name": "TelefonSeelsorge",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "两个号码通同一条线；通话免费、匿名",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0800 111 0 111",
+              "tel": "08001110111"
+            },
+            {
+              "label": "电话",
+              "value": "116 123",
+              "tel": "116123"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天与邮件",
+              "url": "https://www.telefonseelsorge.de/"
+            }
+          ],
+          "source": "TelefonSeelsorge Deutschland · Telefon",
+          "sourceUrl": "https://www.telefonseelsorge.de/telefon/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "Patientenservice 116117",
+          "who": "法定医保参保人",
+          "area": "全国",
+          "use": "预约心理治疗师门诊，不需要转诊单",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116117",
+              "tel": "116117"
+            },
+            {
+              "label": "网页",
+              "value": "查心理治疗预约",
+              "url": "https://www.116117.de/de/psychotherapie.php"
+            }
+          ],
+          "source": "116117.de · Der Patientenservice: die Leistungen",
+          "sourceUrl": "https://www.116117.de/de/patientenservice.php"
+        }
+      ]
+    },
+    {
+      "cc": "fr",
+      "isoAlpha2": "FR",
+      "name": "法国",
+      "en": "France",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/fr/",
+      "lede": "急救 15，通用紧急号码 112。3114 自杀预防专线全天免费，在读学生另有 3040 专线。",
+      "urgent": [
+        {
+          "name": "15 医疗急救 / 112 欧盟统一紧急号码",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "需要医疗急救，或不确定该找哪个部门时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "15",
+              "tel": "15"
+            },
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "Service-Public.fr · Quels sont les numéros en cas d'urgence",
+          "sourceUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+        }
+      ],
+      "now": [
+        {
+          "name": "3114 Numéro national de prévention du suicide",
+          "area": "全国，含海外省",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "3114",
+              "tel": "3114"
+            }
+          ],
+          "source": "3114 · Numéro national de prévention du suicide",
+          "sourceUrl": "https://3114.fr/"
+        },
+        {
+          "name": "3040 学生心理专线",
+          "who": "高等教育在读学生",
+          "area": "法国本土",
+          "when": "周一至周五 10:00–21:00，周六 10:00–14:00",
+          "use": "由心理师、社工与法务人员接听",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "3040",
+              "tel": "3040"
+            }
+          ],
+          "source": "Étudiant.gouv · Le 3040, service dédié au bien-être des étudiants",
+          "sourceUrl": "https://www.etudiant.gouv.fr/fr/3040"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "Santé Psy Étudiant",
+          "who": "高等教育在读学生",
+          "area": "全国",
+          "use": "每学年最多 12 次心理师面谈，学生免费、不用垫付",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "查合作心理师并自己预约",
+              "url": "https://santepsy.etudiant.gouv.fr/"
+            }
+          ],
+          "source": "Étudiant.gouv · Santé Psy Étudiant, les RDV psy gratuits",
+          "sourceUrl": "https://www.etudiant.gouv.fr/fr/sante-psy-etudiant-les-rdv-psy-gratuits-2350"
+        },
+        {
+          "name": "Mon soutien psy",
+          "area": "全国",
+          "use": "每年最多 12 次面谈，每次 50 欧元，医保报销 60%，不需要医生转介",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "查合作心理师",
+              "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17461"
+            }
+          ],
+          "source": "Service-Public.fr · Mon soutien psy",
+          "sourceUrl": "https://www.service-public.gouv.fr/particuliers/actualites/A17461"
+        }
+      ]
+    },
+    {
+      "cc": "nl",
+      "isoAlpha2": "NL",
+      "name": "荷兰",
+      "en": "Netherlands",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/nl/",
+      "lede": "112 通急救、消防和警察。113 Zelfmoordpreventie 全天接荷兰语和英语，人在境外用官网聊天。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "use": "有人生命受威胁，需要救护车、消防或警察立刻出动时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "荷兰中央政府（Rijksoverheid）· Wanneer kan ik alarmnummer 112 bellen?",
+          "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/alarmnummer-112/vraag-en-antwoord/wanneer-112-bellen"
+        }
+      ],
+      "now": [
+        {
+          "name": "113 Zelfmoordpreventie",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "荷兰语、英语",
+          "use": "免费、匿名，只问你想用的名字；号码只能从荷兰境内拨通",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "113",
+              "tel": "113"
+            },
+            {
+              "label": "电话",
+              "value": "0800-0113",
+              "tel": "08000113"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天，人在荷兰境外也能用",
+              "url": "https://www.113.nl/english"
+            }
+          ],
+          "source": "113 Zelfmoordpreventie · English",
+          "sourceUrl": "https://www.113.nl/english"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "家庭医生（huisarts）",
+          "area": "全国",
+          "use": "长期治疗第一步是注册家庭医生；轻的问题由诊所直接处理，重的转诊到 GGZ 心理健康机构",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "政府说明：怎样找到心理帮助",
+              "url": "https://www.rijksoverheid.nl/onderwerpen/geestelijke-gezondheidszorg/vraag-en-antwoord/waar-vind-ik-hulp-bij-psychische-problemen"
+            }
+          ],
+          "source": "荷兰中央政府（Rijksoverheid）· Waar vind ik hulp bij psychische problemen?",
+          "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/geestelijke-gezondheidszorg/vraag-en-antwoord/waar-vind-ik-hulp-bij-psychische-problemen"
+        }
+      ]
+    },
+    {
+      "cc": "be",
+      "isoAlpha2": "BE",
+      "name": "比利时",
+      "en": "Belgium",
+      "group": "欧洲",
+      "checked": "2026-09-07",
+      "pageUrl": "https://yoren.co/help/be/",
+      "lede": "比利时需要紧急求助时，请拨 112；需要谈谈自杀想法时，荷语区拨 1813，法语区拨 0800 32 123。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码 / 101 报警",
+          "area": "全国",
+          "use": "需要救护车、消防或警察时打 112；只需要警察可直接打 101",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "电话",
+              "value": "101",
+              "tel": "101"
+            }
+          ],
+          "source": "比利时联邦内政部 · How to call 112?",
+          "sourceUrl": "https://112.be/en/how-call/how-call-112"
+        }
+      ],
+      "now": [
+        {
+          "name": "Zelfmoordlijn 1813",
+          "area": "荷语区（弗兰德斯）",
+          "when": "电话每天 24 小时；聊天每天 17:00–24:00，周三 12:00 起",
+          "lang": "荷兰语",
+          "use": "匿名、免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1813",
+              "tel": "1813"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天与邮件",
+              "url": "https://www.zelfmoord1813.be/"
+            }
+          ],
+          "source": "Zelfmoord 1813（VLESP）· Op zoek naar hulp?",
+          "sourceUrl": "https://www.zelfmoord1813.be/"
+        },
+        {
+          "name": "Centre de Prévention du Suicide",
+          "area": "法语区",
+          "when": "每天 24 小时",
+          "lang": "法语",
+          "use": "匿名、免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0800 32 123",
+              "tel": "080032123"
+            }
+          ],
+          "source": "Centre de prévention du suicide · La ligne d'écoute 0800 32 123",
+          "sourceUrl": "https://www.preventionsuicide.be/la-ligne-decoute-0800-32-123"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "医保内的一线心理照护（RIZIV / INAMI）",
+          "area": "全国",
+          "use": "通过医保约的心理师，第一次面谈免费，之后每次 11 欧元；不需要医生转诊单",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按地区查签约心理师",
+              "url": "https://www.riziv.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/wat-het-ziekenfonds-terugbetaalt/geestelijke-gezondheidszorg/eerstelijns-psychologische-zorg-in-een-netwerk-voor-geestelijke-gezondheid"
+            }
+          ],
+          "source": "比利时国家疾病与残疾保险局（RIZIV）· Eerstelijns psychologische zorg",
+          "sourceUrl": "https://www.riziv.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/wat-het-ziekenfonds-terugbetaalt/geestelijke-gezondheidszorg/eerstelijns-psychologische-zorg-in-een-netwerk-voor-geestelijke-gezondheid"
+        }
+      ]
+    },
+    {
+      "cc": "ch",
+      "isoAlpha2": "CH",
+      "name": "瑞士",
+      "en": "Switzerland",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/ch/",
+      "lede": "救护 144，警察 117。Tel 143 全天接听德法意三语；想说英语打 0800 143 000，每天 18:00 到 23:00。",
+      "urgent": [
+        {
+          "name": "144 救护 / 117 报警 / 112 欧洲统一",
+          "area": "全国",
+          "use": "有人昏迷或生命危险打 144；需要警察打 117；不确定该找谁、或用外国手机卡时打 112",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "144",
+              "tel": "144"
+            },
+            {
+              "label": "电话",
+              "value": "117",
+              "tel": "117"
+            },
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "瑞士联邦通信办公室（OFCOM）· Other numbers: free of charge or not?",
+          "sourceUrl": "https://www.bakom.admin.ch/en/other-numbers-free-of-charge-or-not"
+        }
+      ],
+      "now": [
+        {
+          "name": "Tel 143 – Die Dargebotene Hand",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "德语、法语、意大利语，按拨打所在语区",
+          "use": "匿名，不显示来电号码",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "143",
+              "tel": "143"
+            }
+          ],
+          "source": "143.ch / Heart2Heart · How to contact us",
+          "sourceUrl": "https://www.143.ch/en/a-conversation-often-helps/"
+        },
+        {
+          "name": "Heart2Heart 英语专线",
+          "area": "瑞士与列支敦士登",
+          "when": "每天 18:00–23:00",
+          "lang": "英语",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0800 143 000",
+              "tel": "0800143000"
+            }
+          ],
+          "source": "143.ch / Heart2Heart · How to contact us",
+          "sourceUrl": "https://www.143.ch/en/a-conversation-often-helps/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "基本医保内的心理治疗",
+          "area": "全国",
+          "use": "先由医生开一份 Anordnung 转介，再找心理治疗师，基本医保按此报销",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "查转介与报销规则",
+              "url": "https://www.bag.admin.ch/de/neuregelung-der-psychologischen-psychotherapie-ab-1-juli-2022"
+            }
+          ],
+          "source": "瑞士联邦公共卫生局（BAG）· Neuregelung der psychologischen Psychotherapie",
+          "sourceUrl": "https://www.bag.admin.ch/de/neuregelung-der-psychologischen-psychotherapie-ab-1-juli-2022"
+        }
+      ]
+    },
+    {
+      "cc": "at",
+      "isoAlpha2": "AT",
+      "name": "奥地利",
+      "en": "Austria",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/at/",
+      "lede": "救护 144，警察 133。TelefonSeelsorge 142 全天免费。",
+      "urgent": [
+        {
+          "name": "144 救护 / 133 报警 / 122 消防 / 112 欧洲统一",
+          "area": "全国",
+          "use": "需要急救、警察或消防；不确定该找谁或用外国手机卡时打 112",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "144",
+              "tel": "144"
+            },
+            {
+              "label": "电话",
+              "value": "133",
+              "tel": "133"
+            },
+            {
+              "label": "电话",
+              "value": "122",
+              "tel": "122"
+            },
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "奥地利公共卫生门户 Gesundheitsportal · Notrufnummern",
+          "sourceUrl": "https://www.gesundheit.gv.at/service/notruf/notrufnummern.html"
+        }
+      ],
+      "now": [
+        {
+          "name": "TelefonSeelsorge Österreich 142",
+          "area": "全国",
+          "when": "电话全年每天 24 小时；聊天每天 16:00–23:00",
+          "use": "保密、免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "142",
+              "tel": "142"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天与邮件",
+              "url": "https://www.telefonseelsorge.at/"
+            }
+          ],
+          "source": "TelefonSeelsorge Österreich · Notruf 142",
+          "sourceUrl": "https://www.telefonseelsorge.at/"
+        },
+        {
+          "name": "Kriseninterventionszentrum",
+          "area": "维也纳",
+          "when": "电话周一至周五 8:00–17:00；面谈周一至周五 10:00–16:00",
+          "use": "急性危机、崩溃或有自杀风险时先打电话约时间",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "01 406 95 95",
+              "tel": "+4314069595"
+            },
+            {
+              "label": "地点",
+              "value": "Lazarettgasse 14A, 1090 Wien"
+            }
+          ],
+          "source": "Kriseninterventionszentrum Wien · Hilfe in Krisensituationen",
+          "sourceUrl": "https://www.kriseninterventionszentrum.at/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "1450 电话健康咨询",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "不是急救、但不知道该看哪个医生时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1450",
+              "tel": "1450"
+            }
+          ],
+          "source": "奥地利公共卫生门户 Gesundheitsportal · Hotline",
+          "sourceUrl": "https://www.gesundheit.gv.at/service/notruf/hotline.html"
+        },
+        {
+          "name": "Gesundheitsportal · 心理治疗查询",
+          "area": "全国",
+          "use": "官方门户汇总各州协会名单、医保合约方与两种报销方式",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "查心理治疗师与报销途径",
+              "url": "https://www.gesundheit.gv.at/service/beratungsstellen/psychotherapie-adressen"
+            }
+          ],
+          "source": "奥地利公共卫生门户 Gesundheitsportal · Psychotherapie: Angebote & Adressen",
+          "sourceUrl": "https://www.gesundheit.gv.at/service/beratungsstellen/psychotherapie-adressen"
+        }
+      ]
+    },
+    {
+      "cc": "it",
+      "isoAlpha2": "IT",
+      "name": "意大利",
+      "en": "Italy",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/it/",
+      "lede": "112 一个号码通所有紧急部门。Telefono Amico 每天 9:00 到 24:00 接听。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "use": "需要警察、消防、海岸警卫或医疗急救时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "意大利内政部公共安全部 · 112.gov.it",
+          "sourceUrl": "https://112.gov.it/"
+        }
+      ],
+      "now": [
+        {
+          "name": "Telefono Amico Italia",
+          "area": "全国",
+          "when": "每天 9:00–24:00",
+          "use": "按国内固话资费计费，服务本身免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "02 2327 2327",
+              "tel": "+390223272327"
+            }
+          ],
+          "source": "Telefono Amico Italia · Come contattarci",
+          "sourceUrl": "https://www.telefonoamico.it/cosa-facciamo/come-contattarci/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "加入国家医疗服务并选定家庭医生",
+          "who": "在意大利长期居留的国际学生",
+          "area": "全国",
+          "use": "到居住地 AUSL 办理加入国家医疗服务 SSN，再选一位家庭医生，之后专科转诊都由他开",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "官方留学生指引",
+              "url": "https://www.universitaly.it/vivere-in-italia"
+            }
+          ],
+          "source": "意大利大学与研究部 · Universitaly",
+          "sourceUrl": "https://www.universitaly.it/vivere-in-italia"
+        }
+      ]
+    },
+    {
+      "cc": "es",
+      "isoAlpha2": "ES",
+      "name": "西班牙",
+      "en": "Spain",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/es/",
+      "lede": "112 通所有紧急部门。024 自杀行为援助专线 24 小时免费，也能在线聊天。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "use": "有立即的生命危险时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "西班牙卫生部 · Línea 024",
+          "sourceUrl": "https://www.sanidad.gob.es/linea024/home.htm"
+        }
+      ],
+      "now": [
+        {
+          "name": "Línea 024 自杀行为援助专线",
+          "who": "有自杀念头或自杀行为的人，以及家属和亲友",
+          "area": "全国",
+          "when": "每天 24 小时，全年无休",
+          "use": "免费、保密",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "024",
+              "tel": "024"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://www2.cruzroja.es/web/cruzroja/chat-linea024"
+            }
+          ],
+          "source": "西班牙红十字会 · Línea 024",
+          "sourceUrl": "https://www2.cruzroja.es/es/linea024"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "社区卫生中心（Atención Primaria）",
+          "area": "全国",
+          "use": "焦虑、抑郁与适应障碍先在基层诊治，超出基层能力时由医生转诊到心理健康专科",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "到住处所属的 centro de salud 挂家庭医生"
+            }
+          ],
+          "source": "西班牙卫生部 · Atención a la salud mental",
+          "sourceUrl": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/ContenidoCS/2AtencionPrimaria/AP-SaludMental.htm"
+        }
+      ]
+    },
+    {
+      "cc": "pt",
+      "isoAlpha2": "PT",
+      "name": "葡萄牙",
+      "en": "Portugal",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/pt/",
+      "lede": "112 通所有紧急部门。1411 只处理自杀与自伤，808 24 24 24 选 4 是心理咨询专线，这条有英语。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "use": "有立即生命危险、严重危机或精神病性发作时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "葡萄牙卫生部 SNS 24 · Aconselhamento psicológico",
+          "sourceUrl": "https://www.sns24.gov.pt/servico/aconselhamento-psicologico-no-sns-24/"
+        }
+      ],
+      "now": [
+        {
+          "name": "1411 全国自杀预防专线",
+          "who": "有自杀念头或自伤行为的人",
+          "area": "全国",
+          "when": "每天 24 小时，全年无休",
+          "use": "免费；只处理自杀与自伤",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1411",
+              "tel": "1411"
+            }
+          ],
+          "source": "葡萄牙卫生部 SNS 24 · Linha nacional de prevenção do suicídio",
+          "sourceUrl": "https://www.sns24.gov.pt/servico/linha-nacional-de-prevencao-do-suicidio/"
+        },
+        {
+          "name": "SNS 24 心理咨询专线",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "葡萄牙语、英语",
+          "use": "由临床心理师接听，做一般心理支持",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "808 24 24 24，接通后选 4",
+              "tel": "808242424"
+            }
+          ],
+          "source": "葡萄牙卫生部 SNS 24 · Aconselhamento psicológico",
+          "sourceUrl": "https://www.sns24.gov.pt/servico/aconselhamento-psicologico-no-sns-24/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "社区卫生中心（centro de saúde）",
+          "who": "持葡萄牙居留许可的外国人",
+          "area": "全国",
+          "use": "凭 SNS 就医号在居住地卫生中心登记，之后看家庭医生并转介心理服务",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "官方登记指引",
+              "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude"
+            }
+          ],
+          "source": "葡萄牙政府 gov.pt · Inscrever-se no centro de saúde",
+          "sourceUrl": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude"
+        }
+      ]
+    },
+    {
+      "cc": "se",
+      "isoAlpha2": "SE",
+      "name": "瑞典",
+      "en": "Sweden",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/se/",
+      "lede": "112 接紧急部门。Mind Självmordslinjen 90101 全天免费。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "use": "有伤害自己或结束生命的想法与计划，或有伤害他人的想法时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "地点",
+              "value": "精神科急诊"
+            }
+          ],
+          "source": "1177 · Söka vård för psykiska besvär",
+          "sourceUrl": "https://www.1177.se/liv--halsa/psykisk-halsa/att-soka-stod-och-hjalp/soka-psykiatrisk-vard/"
+        }
+      ],
+      "now": [
+        {
+          "name": "Mind Självmordslinjen",
+          "who": "有结束生命念头的人，以及为身边人担心的亲友",
+          "area": "全国",
+          "when": "每天 24 小时，全年无休",
+          "use": "匿名，通话费用由 Mind 承担",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "90101",
+              "tel": "90101"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://mind.se/chatt/"
+            }
+          ],
+          "source": "Mind · Självmordslinjen",
+          "sourceUrl": "https://mind.se/stod-kunskap/prata-eller-chatta-med-volontar/sjalvmordslinjen/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "1177 就医咨询",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "护士评估你的就医需要并指路到合适的门诊",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1177",
+              "tel": "1177"
+            },
+            {
+              "label": "网页",
+              "value": "全国官方就医指南",
+              "url": "https://www.1177.se/"
+            }
+          ],
+          "source": "1177 · När du ringer 1177",
+          "sourceUrl": "https://www.1177.se/om-1177/nar-du-ringer-1177/"
+        },
+        {
+          "name": "社区医疗中心与学生健康中心",
+          "area": "全国",
+          "use": "情绪差到影响日常、持续数周以上就可以去；必要时转介精神科门诊",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "联系一家 vårdcentral；在读大学生也可联系学校的 studenthälsan"
+            }
+          ],
+          "source": "1177 · Söka vård för psykiska besvär",
+          "sourceUrl": "https://www.1177.se/liv--halsa/psykisk-halsa/att-soka-stod-och-hjalp/soka-psykiatrisk-vard/"
+        }
+      ]
+    },
+    {
+      "cc": "dk",
+      "isoAlpha2": "DK",
+      "name": "丹麦",
+      "en": "Denmark",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/dk/",
+      "lede": "112 通急救。急性心理危机按大区拨号，首都大区是 1813；Livslinien 70 201 201 也接自杀相关来电。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "use": "急性重病、事故和危及生命的情况",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "borger.dk · Alarm 112",
+          "sourceUrl": "https://www.borger.dk/sundhed-og-sygdom/akut-behov-for-hjaelp/Alarm-112"
+        }
+      ],
+      "now": [
+        {
+          "name": "急性心理危机热线（按大区分号）",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "按人在哪个大区打，和登记居住地无关；接线的配有精神科专业人员",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "首都大区（哥本哈根）1813",
+              "tel": "1813"
+            },
+            {
+              "label": "电话",
+              "value": "西兰大区（罗斯基勒）1818",
+              "tel": "1818"
+            },
+            {
+              "label": "电话",
+              "value": "中日德兰大区（奥胡斯）70 11 31 31",
+              "tel": "+4570113131"
+            },
+            {
+              "label": "电话",
+              "value": "南丹麦大区（欧登塞）70 11 07 07",
+              "tel": "+4570110707"
+            },
+            {
+              "label": "电话",
+              "value": "北日德兰大区（奥尔堡）70 15 03 00",
+              "tel": "+4570150300"
+            }
+          ],
+          "source": "丹麦卫生局（Sundhedsstyrelsen）· Akuttelefon til mennesker i akut psykisk krise",
+          "sourceUrl": "https://www.sst.dk/nyheder/2026/akuttelefon-til-mennesker-i-akut-psykisk-krise-er-etableret-i-hele-landet"
+        },
+        {
+          "name": "Livslinien",
+          "who": "处于危机或有自杀念头的人，以及自杀者的亲友",
+          "area": "全国",
+          "when": "电话每天 09:00–次日 05:00；聊天周一至周五 17:00–21:00，周末 13:00–17:00",
+          "use": "全程匿名",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "70 201 201",
+              "tel": "+4570201201"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://www.livslinien.dk/raadgivning/chatraadgivning"
+            }
+          ],
+          "source": "Livslinien · Kontakt",
+          "sourceUrl": "https://www.livslinien.dk/om-livslinien/kontakt"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "凭家庭医生转诊看心理师",
+          "area": "全国",
+          "use": "18 岁以上、轻中度抑郁或焦虑可转诊",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "先看自己的家庭医生，由医生评估是否符合转诊条件"
+            }
+          ],
+          "source": "borger.dk · Psykologer og psykiatere",
+          "sourceUrl": "https://www.borger.dk/sundhed-og-sygdom/psykolog-og-psykiatri/Psykologer-og-psykiatere"
+        }
+      ]
+    },
+    {
+      "cc": "no",
+      "isoAlpha2": "NO",
+      "name": "挪威",
+      "en": "Norway",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/no/",
+      "lede": "医疗急救打 113。Mental Helse 116 123 全天免费，人在国外拨 +47 911 16 123。",
+      "urgent": [
+        {
+          "name": "113 医疗急救",
+          "area": "全国",
+          "use": "事故、重病或其他有生命危险的情况",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "113",
+              "tel": "113"
+            }
+          ],
+          "source": "Helsenorge · Healthcare in Norway",
+          "sourceUrl": "https://www.helsenorge.no/en/healthcare/"
+        }
+      ],
+      "now": [
+        {
+          "name": "Mental Helse Hjelpetelefonen",
+          "area": "全国",
+          "when": "每天 24 小时，全年无休",
+          "use": "免费，可匿名",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 123",
+              "tel": "116123"
+            },
+            {
+              "label": "电话",
+              "value": "从国外拨 +47 911 16 123",
+              "tel": "+4791116123"
+            }
+          ],
+          "source": "Mental Helse · Hjelpetelefonen",
+          "sourceUrl": "https://mentalhelse.no/fa-hjelp/hjelpetelefonen/"
+        },
+        {
+          "name": "Kirkens SOS",
+          "area": "全国",
+          "when": "每天 24 小时，周末与节假日照常",
+          "use": "可匿名，接听者有保密义务",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "22 40 00 40",
+              "tel": "+4722400040"
+            }
+          ],
+          "source": "Kirkens SOS · SOS-telefonen",
+          "sourceUrl": "https://www.kirkens-sos.no/telefon"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "Legevakt 值班急诊",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "家庭医生不在、又不能等时打，会转到你当时所在地最近的值班急诊",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 117",
+              "tel": "116117"
+            }
+          ],
+          "source": "Helsenorge · Out-of-hours medical service (legevakt)",
+          "sourceUrl": "https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/"
+        },
+        {
+          "name": "Fastlege 家庭医生",
+          "area": "全国",
+          "lines": [
+            {
+              "label": "怎么去",
+              "value": "白天先联系自己的 fastlege，由他评估后转诊心理师或医院专科"
+            }
+          ],
+          "source": "Helsenorge · Healthcare in Norway",
+          "sourceUrl": "https://www.helsenorge.no/en/healthcare/"
+        }
+      ]
+    },
+    {
+      "cc": "fi",
+      "isoAlpha2": "FI",
+      "name": "芬兰",
+      "en": "Finland",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/fi/",
+      "lede": "112 是芬兰唯一的紧急号码。MIELI 危机电话 09 2525 0111 接芬兰语和瑞典语。",
+      "urgent": [
+        {
+          "name": "112 紧急号码",
+          "area": "全国",
+          "use": "生命、健康或财产受到威胁，需要警察、救护车或消防立即出动时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "芬兰紧急响应中心管理局（Hätäkeskuslaitos）· 112.fi",
+          "sourceUrl": "https://112.fi/en/frontpage"
+        }
+      ],
+      "now": [
+        {
+          "name": "MIELI Kriisipuhelin 危机电话",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "芬兰语、瑞典语",
+          "use": "可匿名、保密；提供一次性谈话支持",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "09 2525 0111",
+              "tel": "+358925250111"
+            }
+          ],
+          "source": "MIELI Suomen Mielenterveys ry · Kriisipuhelin",
+          "sourceUrl": "https://mieli.fi/tukea-ja-apua/kriisipuhelin/"
+        },
+        {
+          "name": "MIELI 英语聊天与远程会谈",
+          "area": "全国",
+          "lang": "英语",
+          "use": "对话免费，不需要转介；英语危机热线已于 2026 年 3 月停办，英语支持改走预约",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "在 Tukinet 平台预约",
+              "url": "https://mieli.fi/en/"
+            }
+          ],
+          "source": "MIELI Mental Health Finland · New ways to receive support in English",
+          "sourceUrl": "https://mieli.fi/en/news/new-ways-to-receive-support-in-english/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "芬兰学生健康服务（FSHS / YTHS）",
+          "who": "在芬兰高等院校注册在读的学生，含国际学位生",
+          "area": "全国",
+          "when": "周一至周四 8:00–15:00，周五 8:00–14:00",
+          "use": "同时受理综合健康与心理健康的就诊需求评估",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "+358 46 710 1073",
+              "tel": "+358467101073"
+            },
+            {
+              "label": "网页",
+              "value": "就诊需要评估",
+              "url": "https://www.yths.fi/en/using-services/contact/"
+            }
+          ],
+          "source": "FSHS · Contact the assessment of the need for treatment team",
+          "sourceUrl": "https://www.yths.fi/en/using-services/contact/"
+        },
+        {
+          "name": "Mentalhub.fi",
+          "area": "全国",
+          "use": "由赫尔辛基大学医院运营，有英语版本",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "症状自评、自助项目与公立服务指引",
+              "url": "https://www.mielenterveystalo.fi/en"
+            }
+          ],
+          "source": "HUS · Mentalhub.fi",
+          "sourceUrl": "https://www.mielenterveystalo.fi/en"
+        }
+      ]
+    },
+    {
+      "cc": "pl",
+      "isoAlpha2": "PL",
+      "name": "波兰",
+      "en": "Poland",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/pl/",
+      "lede": "112 和 999 都通急救。116 123 与 800 70 2222 是 24 小时心理危机热线。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码 / 999 医疗急救",
+          "area": "全国",
+          "use": "自己或他人生命受到威胁时；999 直接接通医疗急救调度员",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            }
+          ],
+          "source": "波兰国家健康基金（NFZ）· pacjent.gov.pl「Pogotowie i numer alarmowy」",
+          "sourceUrl": "https://pacjent.gov.pl/pogotowie-i-numer-alarmowy"
+        }
+      ],
+      "now": [
+        {
+          "name": "116 123 心理危机热线",
+          "who": "成年人",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "免费；官方说明这是临时危机支持，不替代心理治疗或专科医生",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 123",
+              "tel": "116123"
+            }
+          ],
+          "source": "波兰数字化事务部 · gov.pl「116 123」",
+          "sourceUrl": "https://www.gov.pl/web/cyfryzacja/miedzynarodowy-dzien-walki-z-depresja"
+        },
+        {
+          "name": "Centrum Wsparcia",
+          "who": "处于心理危机中的成年人",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "免费；按值班表安排精神科医生、律师、社工等不同专业",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "800 70 2222",
+              "tel": "800702222"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天与专家邮件",
+              "url": "https://centrumwsparcia.pl/"
+            }
+          ],
+          "source": "Centrum Wsparcia · 官网（波兰卫生部拨款）",
+          "sourceUrl": "https://centrumwsparcia.pl/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "心理健康中心（Centrum Zdrowia Psychicznego）",
+          "who": "18 岁以上",
+          "area": "全国，按居住地划分辖区",
+          "use": "不需要转诊单，也不需要事先预约；先到接待协调点做需求评估，紧急情况最迟 72 小时内安排就诊地点",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按居住地查所属中心",
+              "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego"
+            }
+          ],
+          "source": "波兰卫生部 · Centra Zdrowia Psychicznego",
+          "sourceUrl": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego"
+        },
+        {
+          "name": "NFZ 患者电话咨询",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "波兰语、英语、乌克兰语、俄语",
+          "use": "问夜间与节假日门诊、最近的急诊科、值班药房、专科预约名额与参保人权利",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "800 190 590",
+              "tel": "800190590"
+            },
+            {
+              "label": "电话",
+              "value": "从国外拨 +48 22 125 66 00",
+              "tel": "+48221256600"
+            }
+          ],
+          "source": "波兰国家健康基金（NFZ）· Telefoniczna Informacja Pacjenta",
+          "sourceUrl": "https://www.nfz.gov.pl/kontakt/telefoniczna-informacja-pacjenta/"
+        }
+      ]
+    },
+    {
+      "cc": "cz",
+      "isoAlpha2": "CZ",
+      "name": "捷克",
+      "en": "Czechia",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/cz/",
+      "lede": "救护打 155，不确定找谁打 112。116 123 心理急救热线全天免费；25 岁以下也可以打 116 111。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码 / 155 医疗急救 / 158 报警",
+          "area": "全国",
+          "use": "需要多支救援力量同时到场或不确定该找谁时打 112；只需救护车打 155；报警打 158",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "电话",
+              "value": "155",
+              "tel": "155"
+            },
+            {
+              "label": "电话",
+              "value": "158",
+              "tel": "158"
+            }
+          ],
+          "source": "捷克消防救援总局 · Linky tísňového volání",
+          "sourceUrl": "https://hzscr.gov.cz/clanek/rady-obyvatelstvu-integrovany-zachranny-system-linky-tisnoveho-volani.aspx"
+        }
+      ],
+      "now": [
+        {
+          "name": "Linka první psychické pomoci 心理急救热线",
+          "who": "成年人及受事件波及的亲友",
+          "area": "全国",
+          "when": "每天 24 小时，夜间按待命值班运行",
+          "use": "全捷克免费，可匿名；受理事故、丧亲、过劳、焦虑、孤独、关系与家暴问题",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 123",
+              "tel": "116123"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://linkapsychickepomoci.cz/chat/"
+            }
+          ],
+          "source": "Cesta z krize, z.ú. · Linka první psychické pomoci",
+          "sourceUrl": "https://linkapsychickepomoci.cz/"
+        },
+        {
+          "name": "Linka bezpečí",
+          "who": "儿童与学生，25 岁及以下",
+          "area": "全国",
+          "when": "电话每天 24 小时；聊天每天 9:00–13:00 与 15:00–19:00",
+          "use": "免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116 111",
+              "tel": "116111"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://www.linkabezpeci.cz/"
+            }
+          ],
+          "source": "捷克国家精神卫生研究所 · Opatruj.se「Krizová pomoc」",
+          "sourceUrl": "https://www.opatruj.se/prvni-pomoc/krizova-pomoc-1"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "国家健康信息门户 · 心理健康指引",
+          "area": "全国",
+          "use": "捷克卫生部主办；另有心理健康服务地图与心理师、精神科医师检索器",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按当下状态查具体步骤与联系方式",
+              "url": "https://www.nzip.cz/dusevni-zdravi"
+            }
+          ],
+          "source": "捷克卫生部 · NZIP「Průvodce duševním zdravím」",
+          "sourceUrl": "https://www.nzip.cz/dusevni-zdravi"
+        }
+      ]
+    },
+    {
+      "cc": "hu",
+      "isoAlpha2": "HU",
+      "name": "匈牙利",
+      "en": "Hungary",
+      "group": "欧洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/hu/",
+      "lede": "112 通警察、救护和灾害救援。116-123 全天免费，境外可拨 06 80 810600。",
+      "urgent": [
+        {
+          "name": "112 欧盟统一紧急号码",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "需要警察、救护车或灾害救援立即到场时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "匈牙利警察总局 · police.hu「Mi a 112-es segélyhívószám?」",
+          "sourceUrl": "https://www.police.hu/hu/112"
+        }
+      ],
+      "now": [
+        {
+          "name": "心理急救电话服务协会（LESZ）",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "116-123 从匈牙利境内任何网络免费；06 80 810600 也可从境外拨打",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "116-123",
+              "tel": "116123"
+            },
+            {
+              "label": "电话",
+              "value": "06 80 810600",
+              "tel": "0680810600"
+            }
+          ],
+          "source": "LESZ · sos116-123.hu",
+          "sourceUrl": "https://sos116-123.hu/"
+        },
+        {
+          "name": "全国危机处理与信息电话（OKIT）",
+          "who": "亲密关系暴力与人口贩运的受害者",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "境内免费，必要时安排安置",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "06 80 20 55 20",
+              "tel": "0680205520"
+            }
+          ],
+          "source": "OKIT · okit.hu",
+          "sourceUrl": "https://okit.hu/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "精神科与成瘾专科门诊",
+          "who": "有 TAJ 号、参加匈牙利强制健康保险的人",
+          "area": "全国",
+          "use": "不需要家庭医生转诊单可直接就诊，就诊带 TAJ 卡和带照片的身份证件",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "官方门诊说明",
+              "url": "https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/egeszsegugyi_ellatasok/jarobeteg_ellatas/jarobeteg_ellatas"
+            }
+          ],
+          "source": "匈牙利国家健康保险基金（NEAK）· Járóbeteg ellátás",
+          "sourceUrl": "https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/egeszsegugyi_ellatasok/jarobeteg_ellatas/jarobeteg_ellatas"
+        }
+      ]
+    },
+    {
+      "cc": "ru",
+      "isoAlpha2": "RU",
+      "name": "俄罗斯",
+      "en": "Russia",
+      "group": "欧洲",
+      "checked": "2026-08-31",
+      "pageUrl": "https://yoren.co/help/ru/",
+      "lede": "112 一号接通所有救援部门。紧急情况部心理援助电话 +7 495 989-50-50 全天接听，人在莫斯科可拨短号 051。",
+      "urgent": [
+        {
+          "name": "112 全国统一紧急号码",
+          "area": "全国",
+          "use": "一号接通消防、应急救援、警察、急救与燃气抢险；欠费、无 SIM 卡也能拨通",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            }
+          ],
+          "source": "俄罗斯紧急情况部（МЧС）·「112 - этот номер должен знать каждый!」",
+          "sourceUrl": "https://36.mchs.gov.ru/deyatelnost/bezopasnost-grazhdan/112-etot-nomer-dolzhen-znat-kazhdyy"
+        }
+      ],
+      "now": [
+        {
+          "name": "紧急情况部紧急心理援助电话",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "受理创伤、重病、丧亲、暴力、孤独、成瘾、自杀念头与焦虑恐惧",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "+7 495 989-50-50",
+              "tel": "+74959895050"
+            },
+            {
+              "label": "网页",
+              "value": "匿名向心理师提问",
+              "url": "https://psi.mchs.gov.ru/"
+            }
+          ],
+          "source": "俄罗斯紧急情况部紧急心理援助中心（ЦЭПП МЧС России）",
+          "sourceUrl": "https://psi.mchs.gov.ru/psihologicheskaya-sluzhba/cepp-mchs-rossii"
+        },
+        {
+          "name": "全国儿童青少年信任热线",
+          "who": "儿童、青少年与家长",
+          "area": "全国",
+          "when": "87 个联邦主体共 210 条区域专线，其中 82 个地区 24 小时接听",
+          "use": "免费，通话不限时长；匿名接听，不显示来电号码，可以用化名",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "8-800-2000-122（固话、手机均可）",
+              "tel": "+78002000122"
+            },
+            {
+              "label": "电话",
+              "value": "124（手机短号，2024 年 12 月起）",
+              "tel": "124"
+            }
+          ],
+          "source": "俄罗斯困境儿童支持基金会（Фонд поддержки детей, находящихся в трудной жизненной ситуации）· Детский телефон доверия",
+          "sourceUrl": "https://fond-detyam.ru/detskiy-telefon-doveriya/"
+        },
+        {
+          "name": "莫斯科紧急心理援助电话",
+          "area": "莫斯科市",
+          "when": "每天 24 小时，含周末与节假日",
+          "use": "对所有类别的人免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "051（莫斯科固话免费）",
+              "tel": "051"
+            },
+            {
+              "label": "电话",
+              "value": "8 495 051（手机）",
+              "tel": "8495051"
+            }
+          ],
+          "source": "莫斯科市心理援助服务局（МСППН）· Неотложная психологическая помощь",
+          "sourceUrl": "https://msph.ru/neotlozhnaya-psikhologicheskaya-pomoshch"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "莫斯科市心理援助服务局咨询",
+          "who": "18 岁以上",
+          "area": "莫斯科市",
+          "use": "需提前预约；在莫斯科有常住登记的俄罗斯公民免费，外国公民为有偿服务",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "8 499 173-09-09",
+              "tel": "+74991730909"
+            },
+            {
+              "label": "网页",
+              "value": "受理规则与预约",
+              "url": "https://msph.ru/pravila-priema"
+            }
+          ],
+          "source": "莫斯科市心理援助服务局（МСППН）· Правила приема",
+          "sourceUrl": "https://msph.ru/pravila-priema"
+        }
+      ]
+    },
+    {
+      "cc": "au",
+      "isoAlpha2": "AU",
+      "name": "澳大利亚",
+      "en": "Australia",
+      "group": "大洋洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/au/",
+      "lede": "紧急打 000。想找人说话打 Lifeline 13 11 14。",
+      "urgent": [
+        {
+          "name": "000（Triple Zero）",
+          "area": "全国",
+          "use": "需要紧急医疗帮助时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "000",
+              "tel": "000"
+            }
+          ],
+          "source": "healthdirect · Mental health helplines",
+          "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines"
+        }
+      ],
+      "now": [
+        {
+          "name": "Lifeline",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "13 11 14",
+              "tel": "131114"
+            },
+            {
+              "label": "短信",
+              "value": "0477 13 11 14",
+              "sms": "0477131114"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://www.lifeline.org.au/chat"
+            }
+          ],
+          "source": "healthdirect · Mental health helplines",
+          "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines"
+        },
+        {
+          "name": "Beyond Blue",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1300 22 4636",
+              "tel": "1300224636"
+            }
+          ],
+          "source": "healthdirect · Mental health helplines",
+          "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "Medicare Mental Health",
+          "area": "全国",
+          "when": "工作日 8:30–17:00，公共假日除外",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1800 595 212",
+              "tel": "1800595212"
+            }
+          ],
+          "source": "healthdirect · Mental health helplines",
+          "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines"
+        }
+      ]
+    },
+    {
+      "cc": "nz",
+      "isoAlpha2": "NZ",
+      "name": "新西兰",
+      "en": "New Zealand",
+      "group": "大洋洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/nz/",
+      "lede": "紧急打 111。1737 全天接听，可打可发短信。",
+      "urgent": [
+        {
+          "name": "111 紧急号码",
+          "area": "全国",
+          "use": "需要警察、消防或救护车紧急出动时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "111",
+              "tel": "111"
+            }
+          ],
+          "source": "新西兰警察 · 111 Emergency Services",
+          "sourceUrl": "https://www.police.govt.nz/call-111"
+        }
+      ],
+      "now": [
+        {
+          "name": "1737, Need to talk?",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "由受训咨询师与同伴支持人员提供短程情绪支持",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1737",
+              "tel": "1737"
+            },
+            {
+              "label": "短信",
+              "value": "1737",
+              "sms": "1737"
+            }
+          ],
+          "source": "1737 Need to talk? · 官网",
+          "sourceUrl": "https://1737.org.nz/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "Healthline",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "可要求口译",
+          "use": "不确定该看谁时先问护士",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0800 611 116",
+              "tel": "0800611116"
+            }
+          ],
+          "source": "新西兰卫生部（Health New Zealand）· Healthline",
+          "sourceUrl": "https://www.healthnz.govt.nz/online-phone-healthcare/healthline"
+        },
+        {
+          "name": "全科诊所里的心理支持",
+          "area": "参与计划的全科诊所",
+          "use": "在参与诊所登记的患者可免费见心理支持人员，不需要转介",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "查参与计划的诊所",
+              "url": "https://www.healthnz.govt.nz/health-topics/mental-health/where-to-get-help/wellbeing-support/wellbeing-support-in-general-practice-gp"
+            }
+          ],
+          "source": "新西兰卫生部（Health New Zealand）· Wellbeing support in general practice",
+          "sourceUrl": "https://www.healthnz.govt.nz/health-topics/mental-health/where-to-get-help/wellbeing-support/wellbeing-support-in-general-practice-gp"
+        }
+      ]
+    },
+    {
+      "cc": "jp",
+      "isoAlpha2": "JP",
+      "name": "日本",
+      "en": "Japan",
+      "group": "亚洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/jp/",
+      "lede": "报警 110，火警与救护 119。よりそいホットライン 0120-279-338 按 2 有中文，每天 10:00 到 22:00。",
+      "urgent": [
+        {
+          "name": "110 报警 / 119 火警与救护",
+          "area": "全国",
+          "use": "遇到犯罪或事故打 110；火灾、需要救护车或救助打 119",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "110",
+              "tel": "110"
+            },
+            {
+              "label": "电话",
+              "value": "119",
+              "tel": "119"
+            }
+          ],
+          "source": "日本警察厅 · ご意見、各種相談・情報提供等",
+          "sourceUrl": "https://www.npa.go.jp/goiken_index.html"
+        }
+      ],
+      "now": [
+        {
+          "name": "よりそいホットライン",
+          "area": "全国",
+          "when": "电话 24 小时受理；按 2 转外语专线，外语专线每天 10:00–22:00",
+          "lang": "中文、英语、韩语、泰语、他加禄语、西班牙语、葡萄牙语、越南语、尼泊尔语、印尼语",
+          "use": "免费。福岛县内改拨 0120-279-226",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0120-279-338",
+              "tel": "0120279338"
+            }
+          ],
+          "source": "一般社团法人社会的包摂支持中心 · 外国語による相談",
+          "sourceUrl": "https://www.since2011.net/yorisoi/n2/"
+        },
+        {
+          "name": "#いのちSOS",
+          "who": "有自杀念头或处在情绪危机中的人",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0120-061-338",
+              "tel": "0120061338"
+            }
+          ],
+          "source": "日本厚生劳动省 · まもろうよ こころ 電話相談",
+          "sourceUrl": "https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "こころの健康相談統一ダイヤル",
+          "area": "全国",
+          "use": "按拨打地自动接入当地都道府县或政令指定都市的公立心理咨询电话，受理时间各地不同",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "0570-064-556",
+              "tel": "0570064556"
+            }
+          ],
+          "source": "日本厚生劳动省 · こころの健康相談統一ダイヤル",
+          "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/jisatsu/kokoro_dial.html"
+        },
+        {
+          "name": "支援情報検索サイト",
+          "area": "全国",
+          "use": "厚生劳动省自杀对策推进室的官方检索站，收电话、邮件与社交媒体窗口",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按地区和烦恼类型查咨询窗口",
+              "url": "https://shienjoho.go.jp/"
+            }
+          ],
+          "source": "日本厚生劳动省自杀对策推进室 · 支援情報検索サイト",
+          "sourceUrl": "https://shienjoho.go.jp/"
+        }
+      ],
+      "chinese": {
+        "value": "よりそいホットライン 0120-279-338 语音导航按 2 进外语专线，官方列明含中文，每天 10:00 到 22:00。",
+        "source": "一般社团法人社会的包摂支持中心 · 外国語による相談",
+        "sourceUrl": "https://www.since2011.net/yorisoi/n2/"
+      }
+    },
+    {
+      "cc": "kr",
+      "isoAlpha2": "KR",
+      "name": "韩国",
+      "en": "South Korea",
+      "group": "亚洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/kr/",
+      "lede": "报警 112，火警与救护 119。自杀预防咨询电话 109 全天接听；1577-0199 按位置接入当地精神健康福祉中心。",
+      "urgent": [
+        {
+          "name": "112 报警 / 119 火警与救护",
+          "area": "全国",
+          "use": "遇到犯罪或被侵害打 112；火灾、需要救护或救助打 119",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "112",
+              "tel": "112"
+            },
+            {
+              "label": "电话",
+              "value": "119",
+              "tel": "119"
+            }
+          ],
+          "source": "韩国行政安全部 · 긴급신고 통합서비스",
+          "sourceUrl": "https://www.mois.go.kr/frt/sub/a06/b10/emergencycall/screen.do"
+        }
+      ],
+      "now": [
+        {
+          "name": "자살예방 상담전화 109",
+          "who": "有自杀念头或处在心理危机中的人，以及身边的人",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "109",
+              "tel": "109"
+            }
+          ],
+          "source": "보건복지상담센터 129 · 자살예방상담전화",
+          "sourceUrl": "https://www.129.go.kr/109"
+        },
+        {
+          "name": "정신건강상담전화 1577-0199",
+          "area": "全国",
+          "use": "按拨打位置接入就近的精神健康福祉中心；夜间与公休日转接广域中心",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1577-0199",
+              "tel": "15770199"
+            }
+          ],
+          "source": "韩国保健福祉部 · 정신건강 복지센터 및 정신건강상담전화 운영",
+          "sourceUrl": "https://www.mohw.go.kr/menu.es?mid=a10706040100"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "국가정신건강정보포털 机构检索",
+          "area": "全国",
+          "use": "国立精神健康中心的官方检索",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按地区查精神健康福祉中心与精神医疗机构",
+              "url": "https://www.mentalhealth.go.kr/portal/health/fac/PotalHealthFacListTab1.do"
+            }
+          ],
+          "source": "韩国国立精神健康中心 · 국가정신건강정보포털",
+          "sourceUrl": "https://www.mentalhealth.go.kr/portal/health/fac/PotalHealthFacListTab1.do"
+        },
+        {
+          "name": "市郡区精神健康福祉中心",
+          "area": "按居住地的市郡区",
+          "use": "社区精神健康服务的基础机构，做登记、个案管理、康复与转介；不知道去哪家可先打 129",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "129",
+              "tel": "129"
+            },
+            {
+              "label": "网页",
+              "value": "官方说明",
+              "url": "https://www.mohw.go.kr/menu.es?mid=a10706040100"
+            }
+          ],
+          "source": "韩国保健福祉部 · 정신건강 복지센터 및 정신건강상담전화 운영",
+          "sourceUrl": "https://www.mohw.go.kr/menu.es?mid=a10706040100"
+        }
+      ]
+    },
+    {
+      "cc": "sg",
+      "isoAlpha2": "SG",
+      "name": "新加坡",
+      "en": "Singapore",
+      "group": "亚洲",
+      "checked": "2026-09-26",
+      "pageUrl": "https://yoren.co/help/sg/",
+      "lede": "报警 999，救护与消防 995。national mindline 1771 和 Samaritans of Singapore 1767 全天接听；华语辅导拨 Care Corner 1800-3535-800。",
+      "urgent": [
+        {
+          "name": "999 报警 / 995 救护与消防",
+          "area": "全国",
+          "use": "报警打 999；救护车与消防打 995；不方便出声时发短信到 70999",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            },
+            {
+              "label": "电话",
+              "value": "995",
+              "tel": "995"
+            },
+            {
+              "label": "短信",
+              "value": "70999",
+              "sms": "70999"
+            }
+          ],
+          "source": "新加坡政府 gov.sg · Contact Us",
+          "sourceUrl": "https://www.gov.sg/contact-us/"
+        }
+      ],
+      "now": [
+        {
+          "name": "national mindline 1771",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "电话、WhatsApp、网页聊天都可以，不需要先有诊断",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1771",
+              "tel": "1771"
+            },
+            {
+              "label": "WhatsApp",
+              "value": "6669 1771",
+              "url": "https://wa.me/6566691771"
+            },
+            {
+              "label": "网页",
+              "value": "在线聊天",
+              "url": "https://www.mindline.sg/"
+            }
+          ],
+          "source": "新加坡卫生部（MOH）· Mental health services",
+          "sourceUrl": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/"
+        },
+        {
+          "name": "Samaritans of Singapore",
+          "who": "有自杀念头、正处危机或受自杀事件影响的人",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "9151 1767 是 WhatsApp 文字支援 CareText",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1767",
+              "tel": "1767"
+            },
+            {
+              "label": "WhatsApp",
+              "value": "9151 1767",
+              "url": "https://wa.me/6591511767"
+            }
+          ],
+          "source": "新加坡保健促进局 HealthHub · MindSG Seeking Support",
+          "sourceUrl": "https://www.healthhub.sg/programmes/mindsg/seeking-support"
+        },
+        {
+          "name": "Care Corner 华语辅导热线",
+          "area": "全国",
+          "when": "每天 10:00–22:00，公共假期除外",
+          "lang": "华语",
+          "use": "家庭关系、丧亲、心理困扰、自伤或自杀念头都可以打",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1800-3535-800（免费）",
+              "tel": "18003535800"
+            }
+          ],
+          "source": "Care Corner Singapore · Toll-Free Counselling Hotline (Mandarin)",
+          "sourceUrl": "https://www.carecorner.org.sg/services/toll-free-counselling-hotline/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "大学心理咨询（NUS）",
+          "area": "新加坡国立大学",
+          "use": "全日制学生免费；可到 Kent Ridge 校区直接排队，也可以电话或电邮 ucs@nus.edu.sg 预约。其他大学看本校学生健康或咨询中心页面",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "+65 6516 2376",
+              "tel": "+6565162376"
+            },
+            {
+              "label": "电话",
+              "value": "Lifeline NUS +65 6516 7777（24 小时）",
+              "tel": "+6565167777"
+            }
+          ],
+          "source": "新加坡国立大学（NUS）· University Health Centre, For Students",
+          "sourceUrl": "https://www.nus.edu.sg/uhc/health-promotion/mental-health/for-students"
+        },
+        {
+          "name": "善友辅导中心",
+          "area": "全国",
+          "when": "周一、三、四、五 9:00–18:00；周二 12:00–21:00；周末与公共假期休息",
+          "lang": "英语、华语",
+          "use": "个人、伴侣与家庭咨询；个人每次 $80（50–60 分钟），首次 $90（90 分钟），可按经济情况申请补贴",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "6741 9293",
+              "tel": "+6567419293"
+            },
+            {
+              "label": "网页",
+              "value": "官网预约",
+              "url": "https://www.shanyou.org.sg/our-services/shan-you-counselling-centre/"
+            }
+          ],
+          "source": "善友 Shan You · Shan You Counselling Centre",
+          "sourceUrl": "https://www.shanyou.org.sg/our-services/shan-you-counselling-centre/"
+        },
+        {
+          "name": "综合诊所心理服务（SingHealth Polyclinics）",
+          "who": "18 岁及以上；学生准证等非居民门诊诊费 $85.35（公民 $18.50），实际按诊疗而定",
+          "area": "Bedok、Eunos、Outram、Punggol、Tampines、Tampines North 六间综合诊所",
+          "use": "轻中度抑郁、焦虑、失眠或适应困难，先由诊所医生评估，需要时转介诊所心理师",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "服务说明与诊所",
+              "url": "https://polyclinic.singhealth.com.sg/our-clinic-services/allied-health-services/psychology"
+            }
+          ],
+          "source": "SingHealth Polyclinics · Psychology",
+          "sourceUrl": "https://polyclinic.singhealth.com.sg/our-clinic-services/allied-health-services/psychology",
+          "extraSources": [
+            {
+              "source": "SingHealth Polyclinics · Health Wellness Clinic 病人须知",
+              "sourceUrl": "https://polyclinic.singhealth.com.sg/Documents/Health%20Wellness%20Clinic%20PIL%20(7%20Mar%2022).pdf"
+            },
+            {
+              "source": "SingHealth Polyclinics · Charges and Payment",
+              "sourceUrl": "https://polyclinic.singhealth.com.sg/clinic-visit/charges-and-payment"
+            }
+          ]
+        },
+        {
+          "name": "卫生部心理服务机构检索",
+          "area": "全国",
+          "use": "16 至 30 岁可预约 CHAT 做心理评估；社区团队 CREST 接 18 岁以上，CREST-Youth 接 12 至 25 岁",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "官方入口与机构目录",
+              "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/"
+            }
+          ],
+          "source": "新加坡卫生部（MOH）· Mental health services",
+          "sourceUrl": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/"
+        }
+      ],
+      "chinese": {
+        "value": "华语倾诉可拨 Care Corner 1800-3535-800，免费，每天 10:00–22:00（公共假期除外）。",
+        "source": "Care Corner Singapore · Toll-Free Counselling Hotline (Mandarin)",
+        "sourceUrl": "https://www.carecorner.org.sg/services/toll-free-counselling-hotline/"
+      }
+    },
+    {
+      "cc": "my",
+      "isoAlpha2": "MY",
+      "name": "马来西亚",
+      "en": "Malaysia",
+      "group": "亚洲",
+      "checked": "2026-09-26",
+      "pageUrl": "https://yoren.co/help/my/",
+      "lede": "紧急统一打 999。Talian HEAL 15555 每天 8:00 到 24:00，Befrienders KL 03-7627 2929 全天接听。",
+      "urgent": [
+        {
+          "name": "999 统一紧急号码",
+          "area": "全国",
+          "use": "警察、消防与拯救、卫生部救护、民防统一使用，通话免费",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            }
+          ],
+          "source": "马来西亚民防部队 · 999 Emergency Services",
+          "sourceUrl": "https://www.civildefence.gov.my/999-emergency-services/?lang=en"
+        }
+      ],
+      "now": [
+        {
+          "name": "Talian HEAL 15555",
+          "who": "抑郁、压力、焦虑、恐慌发作、有自杀风险的人，以及精神疾病患者的家属",
+          "area": "全国",
+          "when": "每天 8:00–24:00，含公共假期",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "15555",
+              "tel": "15555"
+            }
+          ],
+          "source": "马来西亚国家安全理事会 · Talian Bantuan Krisis Kesihatan Mental",
+          "sourceUrl": "https://www.mkn.gov.my/web/ms/2024/02/25/talian-bantuan-krisis-kesihatan-mental/"
+        },
+        {
+          "name": "Befrienders Kuala Lumpur",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "lang": "英语、马来语、淡米尔语",
+          "use": "免费、保密",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "03-7627 2929",
+              "tel": "+60376272929"
+            }
+          ],
+          "source": "Befrienders KL · Contact Us",
+          "sourceUrl": "https://www.befrienders.org.my/contact",
+          "extraSources": [
+            {
+              "source": "Befrienders Worldwide · Befrienders Kuala Lumpur",
+              "sourceUrl": "https://befrienders.org/find-support-now/befrienders-kuala-lumpur/"
+            }
+          ]
+        },
+        {
+          "name": "生命线协会",
+          "area": "全国",
+          "when": "周一至周六 6:30–次日 1:30，官网未列周日",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "15995",
+              "tel": "15995"
+            }
+          ],
+          "source": "生命线协会 Life Line Association Malaysia · 辅导服务",
+          "sourceUrl": "https://lifeline.org.my/7995/counselling-service/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "MENTARI 社区精神健康中心",
+          "area": "全国，按州查询",
+          "use": "卫生部设立的社区中心，做筛查、早期干预门诊与康复；预约不需要诊所转介信，首次咨询免费，之后每次复诊 RM5",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按州查中心地址与电话",
+              "url": "https://mentari.moh.gov.my/contact-us-2/"
+            }
+          ],
+          "source": "马来西亚卫生部 · Mentari Malaysia Official Portal",
+          "sourceUrl": "https://mentari.moh.gov.my/about-us/about-us-what-is-mentari/",
+          "extraSources": [
+            {
+              "source": "马来西亚卫生部 · MENTARI Frequently Asked Question",
+              "sourceUrl": "https://mentari.moh.gov.my/frequently-asked-question/"
+            }
+          ]
+        },
+        {
+          "name": "生命线协会面谈与电邮辅导",
+          "area": "全国",
+          "use": "面谈辅导免费，须先在官网填表预约，未预约不接待到访",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "官网填表预约面谈",
+              "url": "https://lifeline.org.my/7995/counselling-service/"
+            },
+            {
+              "label": "怎么去",
+              "value": "电邮辅导：counselling@lifeline.org.my"
+            }
+          ],
+          "source": "生命线协会 Life Line Association Malaysia · 辅导服务",
+          "sourceUrl": "https://lifeline.org.my/7995/counselling-service/"
+        },
+        {
+          "name": "大学心理咨询",
+          "area": "各大学",
+          "use": "两校都为本校学生提供免费、保密的心理咨询；其他大学看本校咨询中心页面",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "马来亚大学（UM）03-7967 3342",
+              "tel": "+60379673342"
+            },
+            {
+              "label": "电话",
+              "value": "泰莱大学（Taylor's）03-5629 5022",
+              "tel": "+60356295022"
+            }
+          ],
+          "source": "马来亚大学 · Centre for Counseling & Disability Empowerment",
+          "sourceUrl": "https://registrar.um.edu.my/center-for-counseling-amp-disability-empowerment-ccde",
+          "extraSources": [
+            {
+              "source": "Taylor's University · Counselling Services",
+              "sourceUrl": "https://university.taylors.edu.my/en/student-life/support-and-services/counselling-services.html"
+            }
+          ]
+        },
+        {
+          "name": "注册辅导员查询（Lembaga Kaunselor）",
+          "area": "全国",
+          "use": "找私人辅导员前，可先查对方是否在马来西亚辅导员局注册",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "按州属、城市查注册状态",
+              "url": "https://myelkm.kpwkm.gov.my/direktori"
+            }
+          ],
+          "source": "马来西亚辅导员局（Lembaga Kaunselor Malaysia）· MYeLKM Direktori",
+          "sourceUrl": "https://myelkm.kpwkm.gov.my/direktori"
+        }
+      ]
+    },
+    {
+      "cc": "th",
+      "isoAlpha2": "TH",
+      "name": "泰国",
+      "en": "Thailand",
+      "group": "亚洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/th/",
+      "lede": "报警 191，救护 1669。精神卫生厅热线 1323 全天免费。",
+      "urgent": [
+        {
+          "name": "191 报警 / 1669 医疗急救",
+          "area": "全国",
+          "use": "报警打 191；急病、受伤、需要救护车打 1669",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "191",
+              "tel": "191"
+            },
+            {
+              "label": "电话",
+              "value": "1669",
+              "tel": "1669"
+            }
+          ],
+          "source": "泰国皇家警察第九区 · ต้องการความช่วยเหลือ",
+          "sourceUrl": "https://www.police9.go.th/%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD-%E0%B9%81%E0%B8%88/"
+        }
+      ],
+      "now": [
+        {
+          "name": "สายด่วนสุขภาพจิต 1323 精神卫生热线",
+          "area": "全国",
+          "when": "每天 24 小时",
+          "use": "免费，受理压力、焦虑、悲伤与丧失",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "1323",
+              "tel": "1323"
+            }
+          ],
+          "source": "泰国卫生部精神卫生厅（กรมสุขภาพจิต）",
+          "sourceUrl": "https://dmh.go.th/"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "1323 在线预约心理咨询",
+          "area": "全国",
+          "use": "需要接续咨询而不是一次性通话时用",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "约心理咨询时段",
+              "url": "https://1323alltime.camri.go.th/"
+            }
+          ],
+          "source": "泰国精神卫生厅下属机构 · 1323",
+          "sourceUrl": "https://1323alltime.camri.go.th/"
+        },
+        {
+          "name": "Mental Health Check In",
+          "area": "全国",
+          "use": "先做初步评估再决定是否就医，识别风险后转介",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "官方自评与筛查",
+              "url": "https://checkin.dmh.go.th/"
+            }
+          ],
+          "source": "泰国卫生部精神卫生厅 · Mental Health Check In",
+          "sourceUrl": "https://checkin.dmh.go.th/"
+        }
+      ]
+    },
+    {
+      "cc": "ae",
+      "isoAlpha2": "AE",
+      "name": "阿联酋",
+      "en": "United Arab Emirates",
+      "group": "亚洲",
+      "checked": "2026-08-19",
+      "pageUrl": "https://yoren.co/help/ae/",
+      "lede": "报警 999，救护 998。心理支援：阿布扎比打 800 725462，迪拜打 800506，都有英语。",
+      "urgent": [
+        {
+          "name": "999 报警 / 998 救护车 / 997 消防",
+          "area": "全国",
+          "use": "需要警察、救护车或消防时",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "999",
+              "tel": "999"
+            },
+            {
+              "label": "电话",
+              "value": "998",
+              "tel": "998"
+            },
+            {
+              "label": "电话",
+              "value": "997",
+              "tel": "997"
+            }
+          ],
+          "source": "阿联酋政府门户 u.ae · Handling emergencies",
+          "sourceUrl": "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies"
+        }
+      ],
+      "now": [
+        {
+          "name": "800-SAKINA",
+          "area": "阿布扎比酋长国",
+          "when": "每天 24 小时",
+          "lang": "阿拉伯语、英语",
+          "use": "提供心理急救并直接接通有资质的精神卫生专业人员",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "800 725462",
+              "tel": "800725462"
+            }
+          ],
+          "source": "阿布扎比卫生局 · DoH Activates 24/7 Mental Health Support Hotline 800-SAKINA",
+          "sourceUrl": "https://www.doh.gov.ae/en/news/doh-activates-247-mental-health-support-hotline-800-sakina-(725462)"
+        },
+        {
+          "name": "Itma’en",
+          "who": "所有年龄的公民、居民和访客",
+          "area": "迪拜酋长国",
+          "when": "每天 9:00 至午夜",
+          "lang": "阿拉伯语、英语",
+          "use": "与专业辅导员直接通话，需要医疗跟进的转介专科团队",
+          "lines": [
+            {
+              "label": "电话",
+              "value": "800506",
+              "tel": "800506"
+            }
+          ],
+          "source": "Dubai Health · Itma’en Service",
+          "sourceUrl": "https://dubaihealth.ae/w/dubai-health-community-development-authority-and-dubai-health-authority-introduce-the-itma-en-service-to-support-mental-wellbeing-and-quality-of-life-in-dubai"
+        }
+      ],
+      "ongoing": [
+        {
+          "name": "阿联酋官方精神健康服务入口",
+          "area": "全国",
+          "use": "页面列出各酋长国的公立精神健康服务与 Al Amal 精神专科医院",
+          "lines": [
+            {
+              "label": "网页",
+              "value": "政府医院、卫生中心与专科医院",
+              "url": "https://u.ae/en/information-and-services/health-and-fitness/mental-health"
+            }
+          ],
+          "source": "阿联酋政府门户 u.ae · Mental health",
+          "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/mental-health"
+        }
+      ]
+    }
+  ]
+}

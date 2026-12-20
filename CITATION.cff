@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, public-interest tools, or institutional documentation, please cite it as below."
+type: dataset
+title: "Yoren Global Chinese-Language Mental Health Crisis Helpline Dataset"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: CC-BY-SA-4.0
+url: "https://yoren.co/en/help-open-data/"
+repository-code: "https://github.com/yoren-health/chinese-mental-health-crisis-helplines"
+authors:
+  - family-names: "Liu"
+    given-names: "Jichuan"
+    affiliation: "Yoren (有人心理, yoren.co)"
+keywords:
+  - mental health
+  - crisis helplines
+  - suicide prevention
+  - Chinese-language
+  - open data
+  - SDG 3
+  - digital public goods
+abstract: >-
+  A standalone, machine-readable public dataset of 156 verified emergency numbers,
+  mental health crisis helplines, and public urgent-care pathways across 33 countries
+  and regions, structured in Simplified Chinese with English metadata and backed by
+  146 official primary sources. Published under CC BY-SA 4.0 with no commercial listings.
