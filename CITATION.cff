@@ -2,11 +2,17 @@ cff-version: 1.2.0
 message: "If you use this dataset in research, public-interest tools, or institutional documentation, please cite it as below."
 type: dataset
 title: "Yoren Global Chinese-Language Mental Health Crisis Helpline Dataset"
-version: "1.0.0"
-date-released: "2026-12-20"
+doi: "10.5281/zenodo.25452614"
 license: CC-BY-SA-4.0
 url: "https://yoren.co/en/help-open-data/"
 repository-code: "https://github.com/yoren-health/chinese-mental-health-crisis-helplines"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25452614"
+    description: "Zenodo Concept DOI (always resolves to the latest release)"
+  - type: doi
+    value: "10.5281/zenodo.25452615"
+    description: "Zenodo archive DOI for release v1.0.0"
 authors:
   - family-names: "Liu"
     given-names: "Jichuan"
@@ -20,7 +26,9 @@ keywords:
   - SDG 3
   - digital public goods
 abstract: >-
-  A standalone, machine-readable public dataset of 156 verified emergency numbers,
-  mental health crisis helplines, and public urgent-care pathways across 33 countries
-  and regions, structured in Simplified Chinese with English metadata and backed by
-  146 official primary sources. Published under CC BY-SA 4.0 with no commercial listings.
+  A standalone, machine-readable public dataset of verified emergency numbers,
+  mental health crisis helplines, and public urgent-care navigation pathways
+  across multiple countries and regions, structured in Simplified Chinese with
+  English metadata and backed by official primary sources. Machine-computed
+  coverage totals and verification dates are embedded in crisis-helplines.json.
+  Published under CC BY-SA 4.0 with no commercial listings.
